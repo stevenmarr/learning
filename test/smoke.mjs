@@ -11,7 +11,7 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 process.chdir(root);
 require('dotenv').config({ path: path.join(root, '.env') });
 
-const PORT = 3999, BASE = process.env.BASE_PATH ?? '/learning';
+const PORT = Number(process.env.SMOKE_PORT || 3999), BASE = process.env.BASE_PATH ?? '/learning';
 const ORIGIN = `http://127.0.0.1:${PORT}`;
 const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sfe-test-'));
 const USER = process.env.DEFAULT_USER, PASS = process.env.DEFAULT_PASS;
