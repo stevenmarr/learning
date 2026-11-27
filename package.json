@@ -12,7 +12,7 @@
     "start": "node server.js",
     "user": "node scripts/user.js",
     "verify": "node scripts/verify-problems.js",
-    "test": "node --test test/game.test.mjs test/parseNumber.test.mjs test/trackQuality.test.mjs && node test/smoke.mjs"
+    "test": "node --test test/game.test.mjs test/parseNumber.test.mjs test/trackQuality.test.mjs test/mathTrack.test.mjs && node test/smoke.mjs"
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.1.0",

@@ -10,7 +10,7 @@ Same stack as the original StaticsForEngineers app (Node 22+, Express, better-sq
 | Module | Path | v1 depth |
 |--------|------|----------|
 | Engineering Statics (+ Farm game, math toolkit) | `/learning/statics`, `/learning/units`, `/learning/game` | Full (migrated) |
-| Advanced Math (Alg → Calc 1–3 → DE) | `/learning/t/math` | 12 units + level readiness map |
+| Precalculus → Differential Equations | `/learning/t/math` | 38 units (Algebra review 1–3, Precalc 4–11, Calc 1 12–19, Calc 2 20–25, Calc 3 26–31, DE 32–38) + level readiness map |
 | Electrical Circuits | `/learning/t/circuits` | 4 units |
 | Digital Design | `/learning/t/digital` | 4 units |
 | CS Principles | `/learning/t/cs` | 4 units |
