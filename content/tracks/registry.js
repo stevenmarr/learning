@@ -51,13 +51,13 @@ const TRACKS = [
   },
   {
     id: 'emwaves', slug: 'emwaves', title: 'Electromagnetic Waves', short: 'EM Waves',
-    blurb: 'From Maxwell’s picture to light, spectrum, antennas, and wave propagation.',
+    blurb: 'From Maxwell’s picture to light, spectrum, antennas, propagation, and real wireless mic and video links.',
     accent: '#48c9b0', icon: '≋', order: 7, status: 'live', audience: 'andrew',
     hasGame: true, hasToolkit: false, tags: ['physics', 'electrical'],
   },
   {
     id: 'chemistry', slug: 'chemistry', title: 'Chemistry → Organic', short: 'Chemistry',
-    blurb: 'General chemistry foundations through organic functional groups and reaction patterns.',
+    blurb: 'Moles and stoichiometry through bonding, gases, organic mechanisms, and acids, pH and equilibrium.',
     accent: '#e87461', icon: '⚗', order: 8, status: 'live', audience: 'andrew',
     hasGame: true, hasToolkit: false, tags: ['chemistry'],
   },
@@ -69,7 +69,7 @@ const TRACKS = [
   },
   {
     id: 'junior', slug: 'junior', title: 'Junior-High Supplemental', short: 'Junior High',
-    blurb: 'Fractions, percent, integers, geometry, science habits, and rates — warm middle-school boosters.',
+    blurb: '6th-grade math (ratios, fractions, negatives, equations, geometry, statistics) and science (matter, energy, life, Earth and space) with art, dog and music themes.',
     accent: '#f5b041', icon: '★', order: 10, status: 'live', audience: 'nicole',
     hasGame: true, hasToolkit: false, tags: ['middle-school'],
   },
