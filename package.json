@@ -12,7 +12,7 @@
     "start": "node server.js",
     "user": "node scripts/user.js",
     "verify": "node scripts/verify-problems.js",
-    "test": "node --test test/game.test.mjs test/parseNumber.test.mjs test/trackQuality.test.mjs test/mathTrack.test.mjs test/engQuality.test.mjs test/chemParamedicQuality.test.mjs && node test/calc2de.check.js && node test/smoke.mjs"
+    "test": "node --test test/game.test.mjs test/parseNumber.test.mjs test/trackQuality.test.mjs test/mathTrack.test.mjs test/engQuality.test.mjs test/chemParamedicQuality.test.mjs test/physEmQuality.test.mjs && node test/calc2de.check.js && node test/smoke.mjs"
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.1.0",
