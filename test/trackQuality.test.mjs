@@ -32,7 +32,12 @@ describe('pickProblem with single-type units', () => {
     const unit = eng.units.find((u) => u.problems.length === 1) || eng.units[0];
     const only = unit.problems[0].id;
     const id = trackProgress.pickProblem(1, 'chemistry', unit.num, only);
-    assert.equal(id, only);
+    assert.ok(id);
+    // If the unit still has a single type, the only legal pick is that type.
+    // After the chemistry rewrite every unit has multiple types, so the next
+    // question should be a different id — and must not throw either way.
+    if (unit.problems.length === 1) assert.equal(id, only);
+    else assert.notEqual(id, only);
   });
   it('paramedic unit 1 can advance to a different type', () => {
     const id = trackProgress.pickProblem(1, 'paramedic', 1, 'med-u1-mc');
