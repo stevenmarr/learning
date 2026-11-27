@@ -5,6 +5,12 @@ const S = require('../svg');
 const dir = (M) => (M > 0 ? 'counterclockwise' : 'clockwise');
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Replace a set of loads by an equivalent system with the same $\sum\mathbf F$ and the same $\sum M$ about a point.</li>
+<li>Move a force off its line of action only by adding the couple $M=\mathbf r\times\mathbf F$.</li>
+<li>Replace a distributed load by a resultant equal to the area, located at the area’s centroid.</li>
+</ul>
 <h2>Simplifying a messy set of loads</h2>
 <p>Real structures carry many loads: people, snow, machinery, wind. To analyze them we often swap the whole set for a simpler <strong>equivalent system</strong>, one that has exactly the same external effect (the same net push and the same net turning) on a rigid body.</p>
 <p>Two systems are equivalent when they have the same <strong>resultant force</strong> and the same <strong>resultant moment about any one point</strong>:</p>
@@ -52,6 +58,14 @@ ${S.beamDiagram({ L: 4.5, supports: [], loads: [{ type: 'dist', x1: 0, x2: 4.5, 
 
 <div class="example"><h3>Mini example: trapezoid = rectangle + triangle</h3>
 <p>A load runs from $2\ \text{kN/m}$ to $5\ \text{kN/m}$ over $3\ \text{m}$. Rectangle: $2(3) = 6\ \text{kN}$ at $1.5\ \text{m}$. Triangle: $\tfrac12(3)(3) = 4.5\ \text{kN}$ at $2\ \text{m}$. Total $10.5\ \text{kN}$ at $\bar x = (6\cdot1.5 + 4.5\cdot2)/10.5 = 1.714\ \text{m}$.</p></div>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Sliding a force off its line of action without adding the couple $M=\mathbf r\times\mathbf F$.</li>
+<li>Placing a triangular distributed load’s resultant at mid-span. It belongs at $1/3$ of the length from the big end.</li>
+<li>Forgetting existing couples when you sum moments for the equivalent system.</li>
+<li>Reporting a resultant force without saying where it acts. Equivalence needs both the force and the location (or the moment).</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>Equivalent = same $\sum\mathbf F$ and same $\sum M$ about a point.</li><li>Moving a force off its line of action costs a couple $M = \mathbf r\times\mathbf F$.</li><li>Distributed load: resultant = area, located at the area's centroid.</li><li>Uniform load: middle. Triangle: 1/3 of the length from the big end.</li></ul>

@@ -19,6 +19,12 @@ function prattSolve(a, h, P1, P2) {
 }
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Treat truss members as two-force members, and read a negative result as compression if you assumed tension.</li>
+<li>Apply the method of joints, starting where only two unknowns meet.</li>
+<li>Cut a section through at most three unknown members and take moments where two of them meet.</li>
+</ul>
 <h2>What is a truss?</h2>
 <p>A truss is a structure made of straight, slender members joined at their ends to form triangles. Bridges, roof rafters, cranes and transmission towers are all trusses. Triangles are used because a triangle can't change shape without a member changing length, which is what makes a truss rigid and light.</p>
 <p>We analyze trusses with three idealizations:</p>
@@ -63,6 +69,14 @@ ${pratt(3, 4, '6 kN', '12 kN')}
 <li>$\sum M_{U_1} = 0$: $\ -8(3) + F_{L_1L_2}(4) = 0 \Rightarrow F_{L_1L_2} = 6\ \text{kN}$ → <strong>6 kN (T)</strong>.</li>
 <li>$\sum F_y = 0$: $\ 8 - 6 - F_{U_1L_2}(\tfrac45) = 0 \Rightarrow F_{U_1L_2} = 2.5\ \text{kN}$ → <strong>2.5 kN (T)</strong>.</li></ol>
 <p class="check">Check $\sum F_x$: $-7.5 + 2.5(\tfrac35) + 6 = 0$ ✓. Top chords of a simply supported truss are in compression and bottom chords in tension, just like the top and bottom of a bending beam.</p></div>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Treating a truss joint as if members could carry moments. They are two-force members: tension or compression only.</li>
+<li>Starting at a joint with three or more unknowns. Begin where only two unknown member forces meet.</li>
+<li>Cutting a section through more than three unknown members, then running out of equations.</li>
+<li>Forgetting that a negative result (if you assumed tension) is compression, not an automatic algebra disaster.</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>Truss members are two-force members: tension or compression.</li><li>Assume tension; negative means compression.</li><li>Joints: 2 equations per joint. Start where there are only 2 unknowns.</li><li>Sections: cut at most 3 members, then take moments where two of them meet.</li></ul>

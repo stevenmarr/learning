@@ -16,6 +16,12 @@ function inclineSvg(th, labels = {}) {
 }
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Use $F\le\mu_s N$ always, and $F=\mu_s N$ only at impending motion, with friction opposing the impending slip.</li>
+<li>Find $N$ from equilibrium (it is not automatically equal to the weight).</li>
+<li>Check tipping versus slipping, and apply the wedge and belt-friction relations in the lesson.</li>
+</ul>
 <h2>Friction: the force that keeps things put</h2>
 <p>Up to now, surfaces have been "smooth" and could only push straight out (normal force). Real surfaces also resist sliding with a <strong>friction force</strong> $F$ acting <em>along</em> the surface, opposite to the motion (or to the motion that <em>would</em> happen).</p>
 
@@ -60,6 +66,15 @@ ${RM([["e^{\\mu\\beta}", "“e to the mu beta”", "$e \\approx 2.718$ raised to
 <div class="example"><h3>Worked example 2: rope around a post</h3>
 <p>A sailor holds a $500\ \text{N}$ load with a rope wrapped halfway around a post ($\beta = \pi$), $\mu = 0.30$. What pull is needed?</p>
 <ol class="steps"><li>$e^{\mu\beta} = e^{0.30\pi} = 2.566$.</li><li>$T_1 = T_2 / e^{\mu\beta} = 500/2.566 = 194.8\ \text{N}$.</li><li>With 1.5 turns ($\beta = 3\pi$): $e^{0.9\pi} = 16.9$, so only $29.6\ \text{N}$. Extra wraps help enormously.</li></ol></div>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Writing $F=\mu_s N$ when the body is not at impending slip. Below that threshold, $F$ is whatever equilibrium requires, with $F\le\mu_s N$.</li>
+<li>Setting $N$ equal to the weight on a ramp or when other forces have a normal component. Find $N$ from equilibrium.</li>
+<li>Pointing friction the wrong way. It opposes the impending (or actual) relative slip.</li>
+<li>Declaring “it slips” without also checking whether a tall object would tip first.</li>
+<li>Using $\beta$ in degrees inside $T_2=T_1 e^{\mu\beta}$. The angle in that formula is in radians.</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>$F \le \mu_s N$ always. $F = \mu_s N$ only at impending motion.</li><li>Friction opposes the (impending) relative sliding.</li><li>Find $N$ from equilibrium. Don't assume it equals the weight.</li><li>Check tipping vs. slipping for tall objects.</li><li>Belt friction: $T_2 = T_1 e^{\mu\beta}$, with $\beta$ in radians.</li></ul>

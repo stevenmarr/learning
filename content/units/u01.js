@@ -13,6 +13,12 @@ function axesBig(cx, cy, L) {
 }
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Tell mass from weight, and keep SI and US customary units consistent.</li>
+<li>Resolve a force into $x$ and $y$ components, and add forces by adding components.</li>
+<li>Write a 3D cable force from its direction, and use the dot product for angles and projections.</li>
+</ul>
 <h2>Why this unit matters</h2>
 <p>Statics is the study of things that <em>don't move</em>: bridges, cranes, bike frames, the bracket holding up a TV. To design them you need to know every force acting on them, and forces are <strong>vectors</strong>, so they have a size (magnitude) <em>and</em> a direction. This unit gives you the toolkit you will use in every other unit: units, breaking forces into components, and adding forces together.</p>
 
@@ -83,6 +89,14 @@ ${RM([["\\mathbf i,\\ \\mathbf j,\\ \\mathbf k", "“i, j, k” (bold)", "Unit v
 <li><strong>Component of a force along a line</strong> with unit vector $\mathbf u$: $F_{\parallel} = \mathbf F\cdot\mathbf u$.</li></ul>
 ${RM([["\\mathbf A\\cdot\\mathbf B", "“A dot B”", "Multiply matching components and add. The result is a plain number (a scalar), not a vector."], ["\\cos^{-1}", "“inverse cosine” or “arc-cos”", "The angle whose cosine is this number. The −1 is <em>not</em> an exponent."], ["F_{\\parallel}", "“F parallel”", "The part of $\\mathbf F$ that lies along the line."]], ["dot", "invtrig"])}
 <p><strong>Quick example.</strong> $\mathbf A = (3, 4, 0)$ and $\mathbf B = (4, 0, 3)$. Then $\mathbf A\cdot\mathbf B = 3\cdot4 + 4\cdot0 + 0\cdot3 = 12$. Both vectors have length 5, so $\cos\theta = 12/(5\cdot5) = 0.48$ and $\theta = \cos^{-1}0.48 = 61.3^\circ$.</p>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Treating mass (kg) as if it were already a force, or leaving $g$ off $W=mg$.</li>
+<li>Using $\theta$ measured from the wrong reference, or swapping sine and cosine.</li>
+<li>Adding force magnitudes instead of adding components.</li>
+<li>Dropping units mid-work — most wrong statics answers start as unit mistakes.</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>Weight $W = mg$. Mass in kg, weight in N.</li><li>Components: $F_x = F\cos\theta$, $F_y=F\sin\theta$ with $\theta$ CCW from +x.</li><li>Add forces by adding components, never magnitudes.</li><li>3D cable force: $\mathbf F = F\,\mathbf r/|\mathbf r|$.</li></ul>

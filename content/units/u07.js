@@ -12,6 +12,12 @@ function strutSvg(L, b, h) {
 }
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Tell a frame or machine from a truss: multi-force members are allowed, and you must take the structure apart.</li>
+<li>Find two-force members first, then write pin forces as equal-and-opposite pairs.</li>
+<li>Relate mechanical advantage to the ratio of lever arms for a simple machine.</li>
+</ul>
 <h2>Frames and machines vs. trusses</h2>
 <p>In a truss every member is a two-force member. <strong>Frames</strong> (structures that stay put, like a shelf bracket or an A-frame) and <strong>machines</strong> (devices with moving parts that transmit force, like pliers, scissors or a car jack) contain at least one <strong>multi-force member</strong>: a member loaded at three or more points, or loaded along its length. Those members can bend, so their pin forces are <em>not</em> along the member, and each pin force has two unknown components.</p>
 
@@ -42,6 +48,14 @@ ${S.svg(320, 140, S.line(30, 50, 290, 90, 'dg-mem') + S.line(30, 90, 290, 50, 'd
 <li>$\sum M_{\text{pin}} = 0$: $\ F(90) = Q(20) \Rightarrow Q = 100(90/20) = 450\ \text{N}$.</li>
 <li>$F$ and $Q$ act in the same direction on that piece (on opposite sides of the pin), so the pin supplies $F + Q = 550\ \text{N}$ the other way.</li></ol>
 <p class="check">Mechanical advantage $= 90/20 = 4.5$. You trade a big handle swing for a small, powerful jaw motion.</p></div>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Analyzing a frame as if every member were a two-force truss member. Look for multi-force members and take the structure apart.</li>
+<li>Putting a pin force on one member and a different force on the mating member. Newton’s third law: equal and opposite.</li>
+<li>Applying a shared-pin load to both members (double counting) or to neither.</li>
+<li>Chasing every pin component at once instead of spotting two-force members first (one unknown, known direction).</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>Find two-force members first: one unknown each, with a known direction.</li><li>Multi-force members: two unknown components at each pin.</li><li>Shared pins: equal and opposite forces on the two members.</li><li>Machine mechanical advantage = output force / input force = ratio of lever arms.</li></ul>

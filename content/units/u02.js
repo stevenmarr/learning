@@ -22,6 +22,12 @@ function twoCableSvg(a, b, labels = ['A', 'C'], wlabel = 'W') {
 }
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Draw a complete free-body diagram of a particle before writing any equation.</li>
+<li>Write and solve $\sum\mathbf F=\mathbf 0$ in 2D (two unknowns) or 3D (three unknowns).</li>
+<li>Handle cables, springs, and pulleys without letting a cable push or dropping a sign.</li>
+</ul>
 <h2>The big idea</h2>
 <p>A body is in <strong>equilibrium</strong> when it is at rest (or moving at constant velocity). Newton's first law says the net force on it must then be zero. In this unit we treat the object as a <strong>particle</strong>: every force passes through a single point, so nothing can make it rotate and we only have to balance forces.</p>
 $$\gl{sigma}{\sum} \gl{bold}{\mathbf F} = \mathbf 0 \quad\Longleftrightarrow\quad \sum F_x = 0,\ \ \sum F_y = 0\ \ (\text{and } \sum F_z = 0 \text{ in 3D})$$
@@ -65,6 +71,14 @@ ${RM([["\\Rightarrow", "“so” or “which gives”", "The next result follows
 <li>$\sum F_x = 0$: $\ 0.8\,T_A - \tfrac27 T_B - \tfrac27 T_C = 0 \Rightarrow 0.8\,T_A = \tfrac47 T_B \Rightarrow T_B = 1.4\,T_A$.</li>
 <li>$\sum F_z = 0$: $\ 0.6\,T_A + \tfrac67(T_B + T_C) - 900 = 0 \Rightarrow 0.6T_A + \tfrac{12}{7}(1.4T_A) = 3T_A = 900$.</li>
 <li>$T_A = 300\ \text{N}$, $T_B = T_C = 420\ \text{N}$.</li></ol></div>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Writing equations before the FBD is complete (a missing force cannot appear in $\sum F$).</li>
+<li>Letting a cable “push”: a negative tension means the setup or the sign convention needs a second look.</li>
+<li>Resolving a force with the complementary angle, or forgetting the signs of the components.</li>
+<li>Using three scalar equations on a 2D particle, or only two on a 3D particle.</li>
+</ul></div>
 
 <h2>Problem-solving checklist</h2>
 <ul class="takeaways"><li>Draw the FBD first, every time.</li><li>Assume unknown tensions pull away from the particle. A negative answer means a cable would have to push, which a cable can't do. Recheck the setup.</li><li>Choose axes that line up with as many forces as possible (on an incline, tilt them).</li><li>Count unknowns against equations: 2 in 2D, 3 in 3D.</li></ul>

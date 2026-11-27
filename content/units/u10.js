@@ -16,6 +16,12 @@ function secSvg(rects, W, H, opts = {}) {
 }
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Explain $I=\int y^2\,dA$ as “area far from the axis counts more,” with units of length$^4$.</li>
+<li>Use standard formulas (rectangle $bh^3/12$ about its centroid) and the parallel-axis theorem $I=\bar I+Ad^2$.</li>
+<li>Build a composite $I$ by finding the centroid first, then summing $\bar I_i+A_id_i^2$.</li>
+</ul>
 <h2>Why a plank is stiffer on edge</h2>
 <p>Lay a 2×8 board flat across two bricks and stand on it: it sags a lot. Turn it on edge and it barely bends. Same material, same area. What changed is <em>how far the material sits from the bending axis</em>. That property is the <strong>area moment of inertia</strong> (or second moment of area), $I$. In mechanics of materials you'll see it in the beam-bending formulas $\sigma = My/I$ and deflection $\propto 1/(EI)$. Bigger $I$ means a stiffer, stronger beam.</p>
 
@@ -59,6 +65,14 @@ ${secSvg([[65, 0, 20, 130], [0, 130, 150, 20]], 150, 150, { yc: 105.18 })}
 
 <h2>Radius of gyration</h2>
 <p>$k = \sqrt{I/A}$ is the distance at which you could concentrate all the area and get the same $I$. It shows up in column buckling: a column with a small $k$ buckles easily.</p>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Using $bh^3/12$ about the wrong axis (that formula is about a centroidal axis parallel to the side $b$).</li>
+<li>Shifting an axis with $I=\bar I+Ad^2$ but forgetting the $Ad^2$ term — or using a $d$ that is not the distance between the two parallel axes.</li>
+<li>Summing piece inertias before locating the composite centroid, so the $d_i$ values are wrong.</li>
+<li>Mixing up $I_x=\int y^2\,dA$ and $I_y=\int x^2\,dA$ (the subscript names the axis, and the squared distance is the perpendicular distance to that axis).</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>$I = \int y^2 dA$, in units of length<sup>4</sup>.</li><li>Rectangle: $bh^3/12$ about its centroid. Depth matters most.</li><li>Parallel axis: $I = \bar I + Ad^2$.</li><li>Composite: find the centroid first, then sum $\bar I_i + A_id_i^2$.</li></ul>

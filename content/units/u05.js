@@ -13,6 +13,12 @@ const supportsTable = (() => {
 })();
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Write the three 2D rigid-body equilibrium equations $\sum F_x=0$, $\sum F_y=0$, and $\sum M=0$.</li>
+<li>Choose support reactions correctly (roller, pin, fixed) and draw a complete rigid-body FBD.</li>
+<li>Take moments about a point that eliminates unknowns, and check with an unused equation.</li>
+</ul>
 <h2>From particles to rigid bodies</h2>
 <p>A real beam or bracket can rotate as well as slide, so equilibrium now needs both conditions:</p>
 $$\gl{sigma}{\sum} F_x = 0, \qquad \sum F_y = 0, \qquad \sum \gl{moment}{M_{\text{any point}}} = 0$$
@@ -50,6 +56,14 @@ ${S.beamDiagram({ L: 3, supports: [{ type: 'fixed', x: 0 }], loads: [{ type: 'di
 
 <h2>Two-force members</h2>
 <p>If a body has forces applied at only <strong>two points</strong> (and no moments), then for equilibrium those two forces must be equal, opposite, and <strong>along the line joining the two points</strong>. Struts, links and truss members are two-force members. Spotting them early cuts the number of unknowns. You will use this constantly in Units 6 and 7.</p>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Drawing a roller with two reaction components, or a pin with three, or forgetting the moment at a fixed support.</li>
+<li>Omitting a load, a weight, or a reaction from the FBD, then “solving” an incomplete set of forces.</li>
+<li>Taking moments about a point that still leaves several unknowns in the equation, when a better point would have eliminated them.</li>
+<li>Stopping after one equation and never checking with $\sum F$ or a second moment sum.</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>Three equations in 2D: $\sum F_x$, $\sum F_y$, $\sum M$.</li><li>Roller: 1 unknown. Pin: 2. Fixed: 3 (including a moment).</li><li>Take moments about a point where unknowns meet.</li><li>Always check your answers with an equation you didn't use.</li></ul>
