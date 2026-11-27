@@ -21,6 +21,12 @@ function shapeSvg(parts, bounds, extra = '') {
 const tbl = (rows) => String.raw`<table class="tbl"><tr><th>Part</th><th>$A_i$ (mm²)</th><th>$\bar x_i$ (mm)</th><th>$\bar y_i$ (mm)</th><th>$\bar x_iA_i$</th><th>$\bar y_iA_i$</th></tr>${rows.map((r) => `<tr><td>${r[0]}</td><td>${fmt(r[1])}</td><td>${r[2] === null ? '-' : fmt(r[2])}</td><td>${r[3] === null ? '-' : fmt(r[3])}</td><td>${r[2] === null ? '-' : fmt(r[1] * r[2])}</td><td>${r[3] === null ? '-' : fmt(r[1] * r[3])}</td></tr>`).join('')}</table>`;
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Describe a centroid as an area-weighted average position, and use symmetry when it applies.</li>
+<li>Find composite centroids, treating holes as negative areas.</li>
+<li>Recall standard results (triangle, semicircle) and set up a centroid by integration when needed.</li>
+</ul>
 <h2>Where is the "middle" of a shape?</h2>
 <p>The <strong>center of gravity</strong> (CG) is the point where a body's entire weight can be treated as acting. For a uniform, flat plate it coincides with the <strong>centroid</strong> of its area, the shape's geometric center. You've already used centroids: a distributed load's resultant acts at the centroid of the load diagram (Unit 4). Centroids also decide where beams bend about (Unit 10) and whether things tip over.</p>
 
@@ -64,6 +70,14 @@ ${shapeSvg([{ rect: [0, 0, 200, 120] }, { circle: [150, 60, 30], hole: true }], 
 
 <h2>Finding a centroid by integration</h2>
 <p>For a curved boundary, slice the area into thin vertical strips of width $dx$ and height $y(x)$: $dA = y\,dx$. The strip's centroid is at $(x, y/2)$, so $\bar x = \int x\,y\,dx / \int y\,dx$ and $\bar y = \int \tfrac{y}{2}\,y\,dx / \int y\,dx$. For the area under $y = h(x/a)^n$ from $0$ to $a$, this gives $\bar x = \tfrac{n+1}{n+2}a$ and $\bar y = \tfrac{n+1}{2(2n+1)}h$. Check it with $n = 1$, a straight line, so the area is a triangle with its point at the origin: $\bar x = \tfrac23 a$, which matches the triangle rule from Unit 4.</p>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Averaging coordinates of corners instead of weighting by area.</li>
+<li>Forgetting to treat a hole as a negative area, or dropping a piece from the composite sum.</li>
+<li>Measuring a triangle’s centroid from the wrong edge — $h/3$ from the base, $2h/3$ from the vertex.</li>
+<li>Ignoring an axis of symmetry, which would have placed one centroidal coordinate immediately.</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>Centroid = area-weighted average position.</li><li>Use symmetry whenever you can.</li><li>Holes are negative areas.</li><li>Memorize: triangle $h/3$ from the base; semicircle $4r/3\pi$ from the flat edge.</li></ul>

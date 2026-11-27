@@ -8,6 +8,12 @@ const vec = (v) => `(${v.map((x) => fmt(x)).join(',\\ ')})`;
 const dir = (M) => (M > 0 ? 'counterclockwise' : 'clockwise');
 
 const lesson = String.raw`
+<h2>Learning goals</h2>
+<ul>
+<li>Compute a moment as $M=Fd$ with $d$ the perpendicular distance to the line of action.</li>
+<li>Use Varignon’s theorem (components) and, in 3D, $\mathbf M_O=\mathbf r\times\mathbf F$.</li>
+<li>Explain a couple: zero net force, and the same moment about every point.</li>
+</ul>
 <h2>Forces can make things turn</h2>
 <p>Push on a door near the hinge and it barely moves. Push near the handle and it swings easily. A force's turning effect is its <strong>moment</strong> (also called torque). From here on, bodies are no longer points, so we have to keep track of turning as well as pushing.</p>
 
@@ -58,6 +64,14 @@ ${RM([["\\mathbf u_a\\cdot(\\mathbf r\\times\\mathbf F)", "“u-a dot, r cross F
 <p>A <strong>couple</strong> is two forces that are equal in size, opposite in direction, and not on the same line. Their net force is zero, but they still produce a turning effect:</p>
 $$M = F\,d \quad (d = \text{perpendicular distance between the two lines of action})$$
 <p>A couple moment is the <strong>same about every point</strong>. It is a "free vector": you can slide it anywhere on the body without changing its effect. Turning a steering wheel with both hands is a couple.</p>
+
+<div class="tip"><strong>Common mistakes</strong>
+<ul>
+<li>Using the distance to the point of application instead of the perpendicular distance to the line of action.</li>
+<li>Dropping the sign convention (CCW positive in this course) or mixing 2D scalar moments with a 3D cross product casually.</li>
+<li>Reversing $\mathbf r\times\mathbf F$ as $\mathbf F\times\mathbf r$ (that flips the moment).</li>
+<li>Thinking a couple’s moment depends on the point you choose — a couple has the same moment about every point.</li>
+</ul></div>
 
 <h2>Key takeaways</h2>
 <ul class="takeaways"><li>$M = Fd$ with $d$ measured perpendicular to the line of action. CCW is +.</li><li>Components are usually easiest: $M_O = xF_y - yF_x$.</li><li>3D: $\mathbf M_O = \mathbf r\times\mathbf F$; about an axis, $M_a = \mathbf u_a\cdot(\mathbf r\times\mathbf F)$.</li><li>A couple has zero net force and the same moment about every point.</li></ul>
